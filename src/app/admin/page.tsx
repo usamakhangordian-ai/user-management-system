@@ -109,7 +109,7 @@ const AdminPanel = () => {
             ],
           }
         : user
-    );
+    ) as User[];
 
     setUsers(updatedUsers);
     localStorage.setItem('users', JSON.stringify(updatedUsers));
